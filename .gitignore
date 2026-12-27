@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pkl
+*.pt
+.venv/
+.DS_Store
+# Training artifacts are delivered separately, with compact logs/results in results/.
+experiments/
