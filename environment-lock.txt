@@ -1,0 +1,8 @@
+# Python 3.13.7, Windows CPU; actual run environment
+torch==2.15.0
+numpy==2.5.4
+scipy==1.16.3
+pandas==2.3.3
+tqdm==4.67.1
+scikit-learn==1.7.2
+PyYAML==6.0.3

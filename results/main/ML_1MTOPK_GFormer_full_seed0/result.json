@@ -1,0 +1,52 @@
+{
+  "model": "GFormer",
+  "dataset": "ML_1MTOPK",
+  "seed": 0,
+  "ablation": "full",
+  "config": {
+    "epoch": 60,
+    "lr": 0.01,
+    "emb_size": 16,
+    "n_layers": 2,
+    "threads": 4,
+    "early_stop": 15,
+    "l2": 1e-06,
+    "batch_size": 0,
+    "eval_batch_size": 512,
+    "num_workers": 0,
+    "anchor_count": 8,
+    "ssl_nodes": 256,
+    "gformer_reg": 0.0001,
+    "ssl_weight": 1.0,
+    "independence_weight": 0.001
+  },
+  "best_epoch": 9,
+  "epochs_run": 24,
+  "dev": {
+    "NDCG@10": 0.282067579946078,
+    "HR@10": 0.507531865585168,
+    "NDCG@20": 0.3313736885001924,
+    "HR@20": 0.7022016222479722
+  },
+  "test": {
+    "NDCG@10": 0.26730056183111106,
+    "HR@10": 0.48522766770941955,
+    "NDCG@20": 0.31380162527807504,
+    "HR@20": 0.6701425095585679
+  },
+  "training_seconds": 162.97998720000032,
+  "total_seconds": 185.6208101999946,
+  "parameters": 148946,
+  "environment": {
+    "python": "3.13.7",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "device": "cpu"
+  },
+  "data_sha256": {
+    "train": "24e2627156ed03d4e48fb97c15a4e33faf1b59336d434589d008f1e2d087dda7",
+    "dev": "be2aa9d045bedafbb2381081e9c8b84b76e29d9a44c8c8ecb6f39e3ef5e190b1",
+    "test": "c9734bc0b642a1b48a112c000be7ee690c5cd346e7b1ccadc4322bbee30ff605"
+  }
+}

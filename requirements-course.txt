@@ -1,0 +1,8 @@
+# Core CPU course experiment dependencies. Exact versions used are in environment-lock.txt.
+torch>=2.0
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+tqdm>=4.60
+scikit-learn>=1.1
+PyYAML>=6.0

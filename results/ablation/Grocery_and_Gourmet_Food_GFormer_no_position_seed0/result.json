@@ -1,0 +1,52 @@
+{
+  "model": "GFormer",
+  "dataset": "Grocery_and_Gourmet_Food",
+  "seed": 0,
+  "ablation": "no_position",
+  "config": {
+    "epoch": 60,
+    "lr": 0.01,
+    "emb_size": 16,
+    "n_layers": 2,
+    "threads": 4,
+    "early_stop": 15,
+    "l2": 1e-06,
+    "batch_size": 0,
+    "eval_batch_size": 512,
+    "num_workers": 0,
+    "anchor_count": 8,
+    "ssl_nodes": 256,
+    "gformer_reg": 0.0001,
+    "ssl_weight": 1.0,
+    "independence_weight": 0.001
+  },
+  "best_epoch": 60,
+  "epochs_run": 60,
+  "dev": {
+    "NDCG@10": 0.33226711503565237,
+    "HR@10": 0.5257135072542742,
+    "NDCG@20": 0.3573607276161565,
+    "HR@20": 0.6255023499761596
+  },
+  "test": {
+    "NDCG@10": 0.27201084613105736,
+    "HR@10": 0.4584837545126354,
+    "NDCG@20": 0.3000712973707949,
+    "HR@20": 0.569375383148287
+  },
+  "training_seconds": 119.57773439999437,
+  "total_seconds": 156.02535100001842,
+  "parameters": 375921,
+  "environment": {
+    "python": "3.13.7",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "device": "cpu"
+  },
+  "data_sha256": {
+    "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+    "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+    "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+  }
+}

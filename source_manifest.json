@@ -1,0 +1,19 @@
+{
+  "prepared_date": "2026-12-09",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "archives": {
+    "work/ReChorus.zip": {
+      "sha256": "84a07ca3ed9a6d5d4958678fb8a90ea3b5fa85768bb90e1c99281fbb0f07db7d",
+      "zip_comment": "c164ec4303cc20ddcfbd1b57de366a481811d1e5"
+    },
+    "work/GFormer.zip": {
+      "sha256": "9e0fbec9f78a4f8ae2a790280cb89b31502339e3bd5394e80cb63a2c238c0583",
+      "zip_comment": "b2b7bafc30bb5ae592f839e9cd61a5609f83c0ad"
+    },
+    "work/ml-1m.zip": {
+      "sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+      "zip_comment": ""
+    }
+  }
+}

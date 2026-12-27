@@ -1,0 +1,1229 @@
+{
+  "main": [
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "GFormer",
+      "n": 3,
+      "metrics": {
+        "HR@10": {
+          "mean": 0.4528528937629135,
+          "std": 0.0033607358928326417
+        },
+        "NDCG@10": {
+          "mean": 0.26632345614281616,
+          "std": 0.001813795865108182
+        },
+        "HR@20": {
+          "mean": 0.5659696205980519,
+          "std": 0.002935285256646748
+        },
+        "NDCG@20": {
+          "mean": 0.2948610466677884,
+          "std": 0.001608088429020121
+        }
+      },
+      "train_seconds": 107.69306926664042,
+      "epochs": [
+        60,
+        60,
+        60
+      ],
+      "parameters": 376738
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "LightGCN",
+      "n": 3,
+      "metrics": {
+        "HR@10": {
+          "mean": 0.45807506300660716,
+          "std": 0.0027676928893004783
+        },
+        "NDCG@10": {
+          "mean": 0.26676410404359374,
+          "std": 0.0019608672100696637
+        },
+        "HR@20": {
+          "mean": 0.5767545353404627,
+          "std": 0.0031172186350601518
+        },
+        "NDCG@20": {
+          "mean": 0.2967011020036822,
+          "std": 0.0020484355486415275
+        }
+      },
+      "train_seconds": 9.738568666623905,
+      "epochs": [
+        60,
+        60,
+        60
+      ],
+      "parameters": 374336
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "BUIR",
+      "n": 3,
+      "metrics": {
+        "HR@10": {
+          "mean": 0.13420974956292714,
+          "std": 0.052367930533071275
+        },
+        "NDCG@10": {
+          "mean": 0.06313458417590671,
+          "std": 0.02777358059041037
+        },
+        "HR@20": {
+          "mean": 0.24271734441341417,
+          "std": 0.06818388794893797
+        },
+        "NDCG@20": {
+          "mean": 0.09037940888105786,
+          "std": 0.031805336047381574
+        }
+      },
+      "train_seconds": 4.19688709990199,
+      "epochs": [
+        6,
+        60,
+        1
+      ],
+      "parameters": 748944
+    },
+    {
+      "dataset": "ML_1MTOPK",
+      "model": "GFormer",
+      "n": 3,
+      "metrics": {
+        "HR@10": {
+          "mean": 0.4793187347931874,
+          "std": 0.010842178630853145
+        },
+        "NDCG@10": {
+          "mean": 0.2662141388435194,
+          "std": 0.005514162023409625
+        },
+        "HR@20": {
+          "mean": 0.6668983895261267,
+          "std": 0.008802419146436128
+        },
+        "NDCG@20": {
+          "mean": 0.31346251284161497,
+          "std": 0.005111942066308117
+        }
+      },
+      "train_seconds": 190.84602286666632,
+      "epochs": [
+        9,
+        18,
+        9
+      ],
+      "parameters": 148946
+    },
+    {
+      "dataset": "ML_1MTOPK",
+      "model": "LightGCN",
+      "n": 3,
+      "metrics": {
+        "HR@10": {
+          "mean": 0.4942648592283629,
+          "std": 0.012775791414312914
+        },
+        "NDCG@10": {
+          "mean": 0.2760776231553397,
+          "std": 0.008290204175517546
+        },
+        "HR@20": {
+          "mean": 0.6925037654964663,
+          "std": 0.009709574930155618
+        },
+        "NDCG@20": {
+          "mean": 0.32615441442264503,
+          "std": 0.0073134075510620155
+        }
+      },
+      "train_seconds": 729.4755795666715,
+      "epochs": [
+        44,
+        18,
+        4
+      ],
+      "parameters": 146544
+    },
+    {
+      "dataset": "ML_1MTOPK",
+      "model": "BUIR",
+      "n": 3,
+      "metrics": {
+        "HR@10": {
+          "mean": 0.21828293361140078,
+          "std": 0.11462273776527858
+        },
+        "NDCG@10": {
+          "mean": 0.10132518794835127,
+          "std": 0.05605068893843017
+        },
+        "HR@20": {
+          "mean": 0.3881357895956436,
+          "std": 0.16028473033011398
+        },
+        "NDCG@20": {
+          "mean": 0.1438626391809271,
+          "std": 0.06747183129296805
+        }
+      },
+      "train_seconds": 21.24442220007768,
+      "epochs": [
+        1,
+        56,
+        47
+      ],
+      "parameters": 293360
+    }
+  ],
+  "ablation": [
+    {
+      "model": "GFormer",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 0,
+      "ablation": "no_position",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 60,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.33226711503565237,
+        "HR@10": 0.5257135072542742,
+        "NDCG@20": 0.3573607276161565,
+        "HR@20": 0.6255023499761596
+      },
+      "test": {
+        "NDCG@10": 0.27201084613105736,
+        "HR@10": 0.4584837545126354,
+        "NDCG@20": 0.3000712973707949,
+        "HR@20": 0.569375383148287
+      },
+      "training_seconds": 119.57773439999437,
+      "total_seconds": 156.02535100001842,
+      "parameters": 375921,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    {
+      "model": "GFormer",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 0,
+      "ablation": "random_mask",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 60,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.3189546592957058,
+        "HR@10": 0.5137252230774471,
+        "NDCG@20": 0.3453975890170909,
+        "HR@20": 0.6183502486206661
+      },
+      "test": {
+        "NDCG@10": 0.2674456528614771,
+        "HR@10": 0.454260608950344,
+        "NDCG@20": 0.29467227995572554,
+        "HR@20": 0.5623595122948029
+      },
+      "training_seconds": 117.12908039975446,
+      "total_seconds": 152.97642309998628,
+      "parameters": 376738,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "model": "BUIR",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 0,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 6,
+      "epochs_run": 21,
+      "dev": {
+        "NDCG@10": 0.049275937560683554,
+        "HR@10": 0.10707717457938833,
+        "NDCG@20": 0.07432715391844645,
+        "HR@20": 0.20734282405830665
+      },
+      "test": {
+        "NDCG@10": 0.046792943381536445,
+        "HR@10": 0.10469314079422383,
+        "NDCG@20": 0.07183991472684882,
+        "HR@20": 0.20461821401811867
+      },
+      "training_seconds": 3.228250400046818,
+      "total_seconds": 15.462452600011602,
+      "parameters": 748944,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    {
+      "model": "BUIR",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 1,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 60,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.10590334220921309,
+        "HR@10": 0.21299638989169675,
+        "NDCG@20": 0.1368818815547361,
+        "HR@20": 0.3364212247122131
+      },
+      "test": {
+        "NDCG@10": 0.09520278645736632,
+        "HR@10": 0.19467338737143247,
+        "NDCG@20": 0.12710447909351094,
+        "HR@20": 0.3214358694911791
+      },
+      "training_seconds": 7.3340196996578015,
+      "total_seconds": 29.902200000011362,
+      "parameters": 748944,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    {
+      "model": "BUIR",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 2,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 1,
+      "epochs_run": 16,
+      "dev": {
+        "NDCG@10": 0.043318417413590715,
+        "HR@10": 0.09856276820380083,
+        "NDCG@20": 0.06748946608456168,
+        "HR@20": 0.19535453988147947
+      },
+      "test": {
+        "NDCG@10": 0.047408022688817386,
+        "HR@10": 0.10326272052312513,
+        "NDCG@20": 0.0721938328228138,
+        "HR@20": 0.20209794973094475
+      },
+      "training_seconds": 2.0283912000013515,
+      "total_seconds": 10.982720299973153,
+      "parameters": 748944,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    {
+      "model": "GFormer",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 0,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 60,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.32004861463240425,
+        "HR@10": 0.5154281043525646,
+        "NDCG@20": 0.346589037939967,
+        "HR@20": 0.620189360397793
+      },
+      "test": {
+        "NDCG@10": 0.26643878927220355,
+        "HR@10": 0.45330699543627817,
+        "NDCG@20": 0.2943012607165929,
+        "HR@20": 0.5637899325659015
+      },
+      "training_seconds": 102.42319459980354,
+      "total_seconds": 133.00172719999682,
+      "parameters": 376738,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    {
+      "model": "GFormer",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 1,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 60,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.32301869925602317,
+        "HR@10": 0.5211497854369593,
+        "NDCG@20": 0.34959235579688325,
+        "HR@20": 0.6263197329882161
+      },
+      "test": {
+        "NDCG@10": 0.2680768332391734,
+        "HR@10": 0.45596349022546145,
+        "NDCG@20": 0.29667421331829924,
+        "HR@20": 0.5693072678972823
+      },
+      "training_seconds": 105.99321819993202,
+      "total_seconds": 136.2931835000054,
+      "parameters": 376738,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    {
+      "model": "GFormer",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 2,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 60,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.3183651453913161,
+        "HR@10": 0.5159049111095975,
+        "NDCG@20": 0.34456411764204303,
+        "HR@20": 0.6194400926367414
+      },
+      "test": {
+        "NDCG@10": 0.2644547459170715,
+        "HR@10": 0.4492881956270009,
+        "NDCG@20": 0.29360766596847304,
+        "HR@20": 0.564811661330972
+      },
+      "training_seconds": 114.66279500018572,
+      "total_seconds": 147.4469244000502,
+      "parameters": 376738,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    {
+      "model": "LightGCN",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 0,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 60,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.3142220838137612,
+        "HR@10": 0.5101832300252026,
+        "NDCG@20": 0.34260449341088955,
+        "HR@20": 0.6227777399359716
+      },
+      "test": {
+        "NDCG@10": 0.26545871230457085,
+        "HR@10": 0.45596349022546145,
+        "NDCG@20": 0.2957042416203733,
+        "HR@20": 0.5759144472447381
+      },
+      "training_seconds": 9.308236199896783,
+      "total_seconds": 35.61295389995212,
+      "parameters": 374336,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    {
+      "model": "LightGCN",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 1,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 60,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.31795250269856684,
+        "HR@10": 0.5137252230774471,
+        "NDCG@20": 0.3447164524083252,
+        "HR@20": 0.620189360397793
+      },
+      "test": {
+        "NDCG@10": 0.26581462497843217,
+        "HR@10": 0.45705333424153666,
+        "NDCG@20": 0.2953419019228981,
+        "HR@20": 0.5741434507186159
+      },
+      "training_seconds": 10.262574599997606,
+      "total_seconds": 40.35840520000784,
+      "parameters": 374336,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    {
+      "model": "LightGCN",
+      "dataset": "Grocery_and_Gourmet_Food",
+      "seed": 2,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 60,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.3210398151141831,
+        "HR@10": 0.518493290647776,
+        "NDCG@20": 0.3487497827282143,
+        "HR@20": 0.6284313057693618
+      },
+      "test": {
+        "NDCG@10": 0.2690189748477782,
+        "HR@10": 0.4612083645528234,
+        "NDCG@20": 0.29905716246777525,
+        "HR@20": 0.5802057080580342
+      },
+      "training_seconds": 9.644895199977327,
+      "total_seconds": 38.48700570000801,
+      "parameters": 374336,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+        "dev": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+        "test": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+      }
+    },
+    {
+      "model": "BUIR",
+      "dataset": "ML_1MTOPK",
+      "seed": 0,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 1,
+      "epochs_run": 16,
+      "dev": {
+        "NDCG@10": 0.046117092099236534,
+        "HR@10": 0.10119737350328312,
+        "NDCG@20": 0.0731125609474599,
+        "HR@20": 0.20973348783314022
+      },
+      "test": {
+        "NDCG@10": 0.04485180213854416,
+        "HR@10": 0.09940910670837678,
+        "NDCG@20": 0.07331102519021677,
+        "HR@20": 0.2141119221411192
+      },
+      "training_seconds": 7.539752600132488,
+      "total_seconds": 8.771255200030282,
+      "parameters": 293360,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "24e2627156ed03d4e48fb97c15a4e33faf1b59336d434589d008f1e2d087dda7",
+        "dev": "be2aa9d045bedafbb2381081e9c8b84b76e29d9a44c8c8ecb6f39e3ef5e190b1",
+        "test": "c9734bc0b642a1b48a112c000be7ee690c5cd346e7b1ccadc4322bbee30ff605"
+      }
+    },
+    {
+      "model": "BUIR",
+      "dataset": "ML_1MTOPK",
+      "seed": 1,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 56,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.15571383582114462,
+        "HR@10": 0.32715334105832367,
+        "NDCG@20": 0.20461659144899308,
+        "HR@20": 0.5218230977211279
+      },
+      "test": {
+        "NDCG@10": 0.15694339381099998,
+        "HR@10": 0.3281195689954814,
+        "NDCG@20": 0.2077618691111113,
+        "HR@20": 0.529718456725756
+      },
+      "training_seconds": 27.97822020004969,
+      "total_seconds": 30.15039829997113,
+      "parameters": 293360,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "24e2627156ed03d4e48fb97c15a4e33faf1b59336d434589d008f1e2d087dda7",
+        "dev": "be2aa9d045bedafbb2381081e9c8b84b76e29d9a44c8c8ecb6f39e3ef5e190b1",
+        "test": "c9734bc0b642a1b48a112c000be7ee690c5cd346e7b1ccadc4322bbee30ff605"
+      }
+    },
+    {
+      "model": "BUIR",
+      "dataset": "ML_1MTOPK",
+      "seed": 2,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 47,
+      "epochs_run": 60,
+      "dev": {
+        "NDCG@10": 0.10970761346041541,
+        "HR@10": 0.23715720355349557,
+        "NDCG@20": 0.1612341172318071,
+        "HR@20": 0.44302819621475475
+      },
+      "test": {
+        "NDCG@10": 0.10218036789550969,
+        "HR@10": 0.2273201251303441,
+        "NDCG@20": 0.15051502324145322,
+        "HR@20": 0.4205769899200556
+      },
+      "training_seconds": 28.21529380005086,
+      "total_seconds": 30.38812209997559,
+      "parameters": 293360,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "24e2627156ed03d4e48fb97c15a4e33faf1b59336d434589d008f1e2d087dda7",
+        "dev": "be2aa9d045bedafbb2381081e9c8b84b76e29d9a44c8c8ecb6f39e3ef5e190b1",
+        "test": "c9734bc0b642a1b48a112c000be7ee690c5cd346e7b1ccadc4322bbee30ff605"
+      }
+    },
+    {
+      "model": "GFormer",
+      "dataset": "ML_1MTOPK",
+      "seed": 0,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 9,
+      "epochs_run": 24,
+      "dev": {
+        "NDCG@10": 0.282067579946078,
+        "HR@10": 0.507531865585168,
+        "NDCG@20": 0.3313736885001924,
+        "HR@20": 0.7022016222479722
+      },
+      "test": {
+        "NDCG@10": 0.26730056183111106,
+        "HR@10": 0.48522766770941955,
+        "NDCG@20": 0.31380162527807504,
+        "HR@20": 0.6701425095585679
+      },
+      "training_seconds": 162.97998720000032,
+      "total_seconds": 185.6208101999946,
+      "parameters": 148946,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "24e2627156ed03d4e48fb97c15a4e33faf1b59336d434589d008f1e2d087dda7",
+        "dev": "be2aa9d045bedafbb2381081e9c8b84b76e29d9a44c8c8ecb6f39e3ef5e190b1",
+        "test": "c9734bc0b642a1b48a112c000be7ee690c5cd346e7b1ccadc4322bbee30ff605"
+      }
+    },
+    {
+      "model": "GFormer",
+      "dataset": "ML_1MTOPK",
+      "seed": 1,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 18,
+      "epochs_run": 33,
+      "dev": {
+        "NDCG@10": 0.28615261486431937,
+        "HR@10": 0.514870606411742,
+        "NDCG@20": 0.3339758685002506,
+        "HR@20": 0.7056778679026651
+      },
+      "test": {
+        "NDCG@10": 0.27110422714261534,
+        "HR@10": 0.4859228362877998,
+        "NDCG@20": 0.318396455791198,
+        "HR@20": 0.6736183524504692
+      },
+      "training_seconds": 242.94019790011225,
+      "total_seconds": 274.7826890000142,
+      "parameters": 148946,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "24e2627156ed03d4e48fb97c15a4e33faf1b59336d434589d008f1e2d087dda7",
+        "dev": "be2aa9d045bedafbb2381081e9c8b84b76e29d9a44c8c8ecb6f39e3ef5e190b1",
+        "test": "c9734bc0b642a1b48a112c000be7ee690c5cd346e7b1ccadc4322bbee30ff605"
+      }
+    },
+    {
+      "model": "GFormer",
+      "dataset": "ML_1MTOPK",
+      "seed": 2,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 9,
+      "epochs_run": 24,
+      "dev": {
+        "NDCG@10": 0.2849466202856188,
+        "HR@10": 0.5137118578601777,
+        "NDCG@20": 0.3334449574324103,
+        "HR@20": 0.7072228659714175
+      },
+      "test": {
+        "NDCG@10": 0.2602376275568319,
+        "HR@10": 0.4668057003823427,
+        "NDCG@20": 0.3081894574555718,
+        "HR@20": 0.656934306569343
+      },
+      "training_seconds": 166.61788349988637,
+      "total_seconds": 189.1826921000029,
+      "parameters": 148946,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "24e2627156ed03d4e48fb97c15a4e33faf1b59336d434589d008f1e2d087dda7",
+        "dev": "be2aa9d045bedafbb2381081e9c8b84b76e29d9a44c8c8ecb6f39e3ef5e190b1",
+        "test": "c9734bc0b642a1b48a112c000be7ee690c5cd346e7b1ccadc4322bbee30ff605"
+      }
+    },
+    {
+      "model": "LightGCN",
+      "dataset": "ML_1MTOPK",
+      "seed": 0,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 44,
+      "epochs_run": 59,
+      "dev": {
+        "NDCG@10": 0.2834206923466874,
+        "HR@10": 0.5071456160679799,
+        "NDCG@20": 0.3348483342044039,
+        "HR@20": 0.7106991116261104
+      },
+      "test": {
+        "NDCG@10": 0.2687812415705486,
+        "HR@10": 0.4824469933958985,
+        "NDCG@20": 0.3192666674223564,
+        "HR@20": 0.6819603753910324
+      },
+      "training_seconds": 2166.397793900105,
+      "total_seconds": 2184.4170453000115,
+      "parameters": 146544,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "24e2627156ed03d4e48fb97c15a4e33faf1b59336d434589d008f1e2d087dda7",
+        "dev": "be2aa9d045bedafbb2381081e9c8b84b76e29d9a44c8c8ecb6f39e3ef5e190b1",
+        "test": "c9734bc0b642a1b48a112c000be7ee690c5cd346e7b1ccadc4322bbee30ff605"
+      }
+    },
+    {
+      "model": "LightGCN",
+      "dataset": "ML_1MTOPK",
+      "seed": 1,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 18,
+      "epochs_run": 33,
+      "dev": {
+        "NDCG@10": 0.2819390689843015,
+        "HR@10": 0.5032831208960988,
+        "NDCG@20": 0.33442805231565637,
+        "HR@20": 0.7106991116261104
+      },
+      "test": {
+        "NDCG@10": 0.27435928833998774,
+        "HR@10": 0.49252693778241224,
+        "NDCG@20": 0.32536684183983594,
+        "HR@20": 0.694473409801877
+      },
+      "training_seconds": 13.994252899836283,
+      "total_seconds": 21.69515710003907,
+      "parameters": 146544,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "24e2627156ed03d4e48fb97c15a4e33faf1b59336d434589d008f1e2d087dda7",
+        "dev": "be2aa9d045bedafbb2381081e9c8b84b76e29d9a44c8c8ecb6f39e3ef5e190b1",
+        "test": "c9734bc0b642a1b48a112c000be7ee690c5cd346e7b1ccadc4322bbee30ff605"
+      }
+    },
+    {
+      "model": "LightGCN",
+      "dataset": "ML_1MTOPK",
+      "seed": 2,
+      "ablation": "full",
+      "config": {
+        "epoch": 60,
+        "lr": 0.01,
+        "emb_size": 16,
+        "n_layers": 2,
+        "threads": 4,
+        "early_stop": 15,
+        "l2": 1e-06,
+        "batch_size": 0,
+        "eval_batch_size": 512,
+        "num_workers": 0,
+        "anchor_count": 8,
+        "ssl_nodes": 256,
+        "gformer_reg": 0.0001,
+        "ssl_weight": 1.0,
+        "independence_weight": 0.001
+      },
+      "best_epoch": 4,
+      "epochs_run": 19,
+      "dev": {
+        "NDCG@10": 0.2943939716918252,
+        "HR@10": 0.5222093472383159,
+        "NDCG@20": 0.3459680454307001,
+        "HR@20": 0.7269215913480108
+      },
+      "test": {
+        "NDCG@10": 0.28509233955548274,
+        "HR@10": 0.5078206465067779,
+        "NDCG@20": 0.3338297340057428,
+        "HR@20": 0.7010775112964894
+      },
+      "training_seconds": 8.034691900073085,
+      "total_seconds": 14.6070162000251,
+      "parameters": 146544,
+      "environment": {
+        "python": "3.13.7",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "device": "cpu"
+      },
+      "data_sha256": {
+        "train": "24e2627156ed03d4e48fb97c15a4e33faf1b59336d434589d008f1e2d087dda7",
+        "dev": "be2aa9d045bedafbb2381081e9c8b84b76e29d9a44c8c8ecb6f39e3ef5e190b1",
+        "test": "c9734bc0b642a1b48a112c000be7ee690c5cd346e7b1ccadc4322bbee30ff605"
+      }
+    }
+  ],
+  "std_definition": "sample standard deviation, ddof=1"
+}
